@@ -9,7 +9,8 @@
     ],
     "license": "MIT",
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
+        "ext-gd": "*",
         "algolia/scout-extended": "4.0",
         "barryvdh/laravel-dompdf": "^3.1",
         "laravel/framework": "^13.17",
